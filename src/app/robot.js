@@ -4,6 +4,6 @@ export default function robots() {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://lpladvisorr.com/sitemap.xml",
+    sitemap: "https://l.lpladvisorr.com/sitemap.xml",
   };
 }
