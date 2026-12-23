@@ -4,6 +4,6 @@ export default function robots() {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://mymartinsbenefits.com/sitemap.xml",
+    sitemap: "https://lpladvisorr.com/sitemap.xml",
   };
 }

@@ -1,13 +1,7 @@
-<svg width="800" height="916" viewBox="0 0 800 916" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <!-- Blue outer shield -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="12" fill="#1c355e" />
   <path
-    d="M55 0H745C775.376 0 800 24.6243 800 55V469C800 625 650 790 450 905C419.071 922.79 380.929 922.79 350 905C150 790 0 625 0 469V55C0 24.6243 24.6243 0 55 0Z"
-    fill="#004BF6"
-  />
-
-  <!-- White inner V -->
-  <path
-    d="M177 197H283L400 503L517 197H623L454 631H343L177 197Z"
-    fill="#FFFFFF"
+    d="M22 16h7v25h15v7H22V16z"
+    fill="#ffffff"
   />
 </svg>

@@ -109,7 +109,7 @@ export default function AdminPage() {
         <div className="border-b border-[#e5e7eb] flex gap-6 md:gap-12 overflow-x-auto text-[16px] md:text-[18px] text-[#6b7280] whitespace-nowrap scrollbar-hide">
          
           <button className="pb-[18px] border-b-[3px] border-[#4f46ff] text-[#4f46ff] font-[500]">
-       vestwell
+       LPL Finacial
           </button>
          
         </div>
@@ -153,7 +153,7 @@ export default function AdminPage() {
               >
                 <div>
                   <p className="text-[#4f46ff] text-[15px] md:text-[16px] font-[500] mb-2">
-                vestwell
+                LPL Finacial
                   </p>
 
                   <p className="text-[18px] md:text-[19px] text-[#111827] mb-[6px] leading-tight">
